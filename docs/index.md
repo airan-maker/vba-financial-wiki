@@ -12,9 +12,6 @@ hero:
     - theme: brand
       text: 시작하기 →
       link: /guide/getting-started
-    - theme: alt
-      text: GitHub
-      link: https://github.com/your-repo
 
 features:
   - icon: 📘
