@@ -5,9 +5,6 @@ hero:
   name: "VBA Financial Modeling"
   text: "Excel 매크로로 배우는 금융 모델링"
   tagline: 남이 짜 놓은 매크로를 무섭지 않게 읽고, 직접 수정할 수 있는 실력까지
-  image:
-    src: /hero-image.jpg
-    alt: VBA Financial Modeling
   actions:
     - theme: brand
       text: 시작하기 →
