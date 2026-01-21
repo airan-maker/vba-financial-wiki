@@ -1,9 +1,69 @@
 import { defineConfig } from 'vitepress'
+import mathjax3 from 'markdown-it-mathjax3'
+
+const customElements = [
+  'mjx-container',
+  'mjx-assistive-mml',
+  'math',
+  'maction',
+  'maligngroup',
+  'malignmark',
+  'menclose',
+  'merror',
+  'mfenced',
+  'mfrac',
+  'mi',
+  'mlongdiv',
+  'mmultiscripts',
+  'mn',
+  'mo',
+  'mover',
+  'mpadded',
+  'mphantom',
+  'mroot',
+  'mrow',
+  'ms',
+  'mscarries',
+  'mscarry',
+  'msgroup',
+  'mstack',
+  'msline',
+  'mspace',
+  'msqrt',
+  'msrow',
+  'mstyle',
+  'msub',
+  'msup',
+  'msubsup',
+  'mtable',
+  'mtd',
+  'mtext',
+  'mtr',
+  'munder',
+  'munderover',
+  'semantics',
+  'annotation',
+  'annotation-xml'
+]
 
 export default defineConfig({
   title: "VBA Financial Modeling",
   description: "Excel 매크로로 배우는 Financial Modeling 완벽 가이드",
   lang: 'ko-KR',
+
+  markdown: {
+    config: (md) => {
+      md.use(mathjax3)
+    }
+  },
+
+  vue: {
+    template: {
+      compilerOptions: {
+        isCustomElement: (tag) => customElements.includes(tag)
+      }
+    }
+  },
 
   head: [
     ['link', { rel: 'icon', href: '/favicon.ico' }]
@@ -16,7 +76,7 @@ export default defineConfig({
       { text: '홈', link: '/' },
       { text: '가이드', link: '/guide/getting-started' },
       { text: 'Reference', link: '/reference/formulas' },
-      { text: 'GitHub', link: 'https://github.com/your-repo' }
+      { text: 'GitHub', link: 'https://github.com/airan-maker/vba-financial-wiki' }
     ],
 
     sidebar: {
@@ -88,7 +148,7 @@ export default defineConfig({
     },
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/your-repo' }
+      { icon: 'github', link: 'https://github.com/airan-maker/vba-financial-wiki' }
     ],
 
     footer: {

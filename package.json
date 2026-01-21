@@ -7,10 +7,18 @@
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs"
   },
-  "keywords": ["vba", "excel", "financial-modeling", "wiki"],
+  "keywords": [
+    "vba",
+    "excel",
+    "financial-modeling",
+    "wiki"
+  ],
   "author": "",
   "license": "MIT",
   "devDependencies": {
     "vitepress": "^1.6.4"
+  },
+  "dependencies": {
+    "markdown-it-mathjax3": "^4.3.2"
   }
 }
